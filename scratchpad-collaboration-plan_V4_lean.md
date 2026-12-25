@@ -118,7 +118,7 @@ use any language, but it has to be a Git repository. Without Git the script can'
 whether files changed after a check, and every build ends as `unverified`.
 
 ```sh
-python3 - scratchpad-collaboration-plan_V4.md <<'END'
+python3 - scratchpad-collaboration-plan_V4_lean.md <<'END'
 import hashlib, pathlib, re, sys
 text = pathlib.Path(sys.argv[1]).read_text(encoding="utf-8")
 for name, body in re.findall(r"<!-- file: (\S+) -->\n(.*?)<!-- end file -->", text, re.S):
